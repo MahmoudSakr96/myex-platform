@@ -5,7 +5,7 @@ Search public MyEx consumer experiences and reviewed physical-goods coupons, in 
 ## Install
 
 ```
-gemini extensions install https://github.com/myex-app/myex-platform
+gemini extensions install https://github.com/MahmoudSakr96/myex-platform
 ```
 
 ## Try it
