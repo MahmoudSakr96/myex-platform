@@ -1,0 +1,10 @@
+{
+  "name": "myex-platform",
+  "version": "1.0.2",
+  "description": "Search public MyEx experiences and reviewed physical-goods coupons with source links.",
+  "mcpServers": {
+    "myex": {
+      "httpUrl": "https://api.my-ex.app/mcp/chatgpt-public"
+    }
+  }
+}
